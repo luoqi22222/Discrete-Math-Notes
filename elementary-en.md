@@ -55,7 +55,7 @@ For $n\ge1$, sum the lengths of all partitions into equal positive parts and sub
 **Proof.** The lengths available for equal parts are the divisors of $n$. A run of length $\ell$ starting at $s$ satisfies $2n=\ell(2s+\ell-1)$. Its two factors have opposite parity and the second is larger. For every odd divisor $d$ of $n$, sort $d$ and $2n/d$ as $\ell<v$. Then $s=(v-\ell+1)/2$ is a positive integer. This gives a bijection and hence
 
 $$
-a_n=\sum_{d\mid n}d-\sum_{\substack{d\mid n\\d\text{ odd}}}\min(d,2n/d).
+a_n=\sum_{d\mid n}d-\sum_{d\mid n, 2\nmid d}\min(d,2n/d).
 $$
 
 For even $n$ the unpaired divisor $n$ contributes $n$ and all other net contributions are nonnegative. Also $a_1=0$. For odd $n\ge3$ the divisor $n$ contributes $n-2$. Equality holds precisely when every proper divisor satisfies $d^2\le2n$.
@@ -125,16 +125,16 @@ At $n=13$ the restricted equation fails since 13 and 17 are primes congruent to 
 
 Let $\mathcal F$ be a finite family of distinct finite sets closed under binary unions. Call an element frequent if it belongs to at least half the members.
 
-**The pair case.** If $P=\{a,b\}$ is a member, then $a$ or $b$ is frequent. Let $u,v,w$ count members containing zero, one and two elements of $P$, respectively. The map $S\mapsto S\cup P$ injects the first group into the third, since removing $P$ recovers $S$. Thus $w\ge u$. The two frequencies sum to $v+2w\ge u+v+w=|\mathcal F|$. The same injection for a singleton proves that its element is frequent.
+**The pair case.** If $P=\lbrace a,b\rbrace$ is a member, then $a$ or $b$ is frequent. Let $u,v,w$ count members containing zero, one and two elements of $P$, respectively. The map $S\mapsto S\cup P$ injects the first group into the third, since removing $P$ recovers $S$. Thus $w\ge u$. The two frequencies sum to $v+2w\ge u+v+w=|\mathcal F|$. The same injection for a singleton proves that its element is frequent.
 
-**The boundary at three elements.** The following is a relabelling of the published 19-set example. Let $P=\{a,b,c\}$ and $Q=\{x,y,z,w\}$ be disjoint. Include $R\cup S$ for every choice in the table.
+**The boundary at three elements.** The following is a relabelling of the published 19-set example. Let $P=\lbrace a,b,c\rbrace$ and $Q=\lbrace x,y,z,w\rbrace$ be disjoint. Include $R\cup S$ for every choice in the table.
 
 | Outer part $R$ | Allowed inner parts $S$ | Count |
 |---|---|---:|
 | $\varnothing$ | $\varnothing,P$ | 2 |
-| $Q\setminus\{x\}$ | $\varnothing,\{a\},P$ | 3 |
-| $Q\setminus\{y\}$ | $\varnothing,\{b\},P$ | 3 |
-| $Q\setminus\{z\}$ | $\varnothing,\{c\},P$ | 3 |
+| $Q\setminus\lbrace x\rbrace$ | $\varnothing,\lbrace a\rbrace,P$ | 3 |
+| $Q\setminus\lbrace y\rbrace$ | $\varnothing,\lbrace b\rbrace,P$ | 3 |
+| $Q\setminus\lbrace z\rbrace$ | $\varnothing,\lbrace c\rbrace,P$ | 3 |
 | $Q$ | all subsets of $P$ | 8 |
 
 Each row is closed under unions. Two distinct middle rows give outer part $Q$, where every inner part is allowed. The first row keeps the other inner part or replaces it by $P$, and the last row always gives outer part $Q$. This proves closure. The member $P$ has three elements of frequency $1+4+4=9$ each. Meanwhile $w$ belongs to 17 members. This refutes the stronger requirement that a frequent element belong to a specified triple. The family itself satisfies Frankl’s condition.

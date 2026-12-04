@@ -93,7 +93,7 @@ The inequality $Y\ge(N+1)Z$ persists because $2(N+1)Z-1\ge(N+1)(2Z-1)$. It remai
 For the first $h\le i$ reverse steps, both maps send $u\ge1$ to at least $2u/3$. Induction gives $Z\ge(3/2)^{i-h}\ge1$. At a depth $i\le h\le L$, let $v$ count the uses of $u\mapsto2u/3$. Tracking the difference gives
 
 $$
-Y-Z=N\,2^{h-i}3^{i-v}.
+Y-Z=N\cdot 2^{h-i}3^{i-v}.
 $$
 
 This is integral because $h\ge i$, $v\le L$ and $3^L\mid N$. As $Y$ is integral, so is $Z$ at every depth from $i$ onward. At depth $i$ it is positive, and both maps send positive integers to positive values. Integrality at each successive depth therefore keeps $Z\ge1$. We obtain $x=Y-1\ge N$, completing the proof.

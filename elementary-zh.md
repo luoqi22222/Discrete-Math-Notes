@@ -55,7 +55,7 @@ $$
 **证明。** 相等拆分的项数恰好取遍 $n$ 的正约数。若连续拆分的首项为 $s$、长度为 $\ell$，则 $2n=\ell(2s+\ell-1)$。两个因子奇偶性不同，第二个因子更大。反过来，对任一奇约数 $d$，将 $d$ 和 $2n/d$ 按大小排列为 $\ell<v$，则 $s=(v-\ell+1)/2$ 为正整数。这给出了双射，因此
 
 $$
-a_n=\sum_{d\mid n}d-\sum_{\substack{d\mid n\\d\text{ odd}}}\min(d,2n/d).
+a_n=\sum_{d\mid n}d-\sum_{d\mid n, 2\nmid d}\min(d,2n/d).
 $$
 
 若 $n$ 为偶数，约数 $n$ 本身在第一项中贡献 $n$，其余约数的净贡献均非负。另有 $a_1=0$。若 $n\ge3$ 为奇数，约数 $n$ 恰贡献 $n-2$。等号成立当且仅当每个真约数都满足 $d^2\le2n$。
@@ -125,16 +125,16 @@ $$
 
 设 $\mathcal F$ 是由有限个不同有限集合组成的族，任意两个成员的并集仍在族中。若某元素出现在至少一半的成员中，称它为高频元素。
 
-**二元情形。** 若 $P=\{a,b\}$ 属于族，则 $a,b$ 至少有一个是高频元素。设分别含有 $P$ 中零个、一个、两个元素的成员数为 $u,v,w$。映射 $S\mapsto S\cup P$ 将第一组单射到第三组，因为删去 $P$ 即可恢复 $S$。故 $w\ge u$。两个元素的总出现次数为 $v+2w\ge u+v+w=|\mathcal F|$。对单元素集合使用同一单射，可得其唯一元素也是高频元素。
+**二元情形。** 若 $P=\lbrace a,b\rbrace$ 属于族，则 $a,b$ 至少有一个是高频元素。设分别含有 $P$ 中零个、一个、两个元素的成员数为 $u,v,w$。映射 $S\mapsto S\cup P$ 将第一组单射到第三组，因为删去 $P$ 即可恢复 $S$。故 $w\ge u$。两个元素的总出现次数为 $v+2w\ge u+v+w=|\mathcal F|$。对单元素集合使用同一单射，可得其唯一元素也是高频元素。
 
-**三元情形的边界。** 下表将已发表的 19 集合例子重新标记。取两个不相交的集合 $P=\{a,b,c\}$ 和 $Q=\{x,y,z,w\}$。对表中每种组合，将 $R\cup S$ 加入族。
+**三元情形的边界。** 下表将已发表的 19 集合例子重新标记。取两个不相交的集合 $P=\lbrace a,b,c\rbrace$ 和 $Q=\lbrace x,y,z,w\rbrace$。对表中每种组合，将 $R\cup S$ 加入族。
 
 | 外部部分 $R$ | 允许的内部部分 $S$ | 成员数 |
 |---|---|---:|
 | $\varnothing$ | $\varnothing,P$ | 2 |
-| $Q\setminus\{x\}$ | $\varnothing,\{a\},P$ | 3 |
-| $Q\setminus\{y\}$ | $\varnothing,\{b\},P$ | 3 |
-| $Q\setminus\{z\}$ | $\varnothing,\{c\},P$ | 3 |
+| $Q\setminus\lbrace x\rbrace$ | $\varnothing,\lbrace a\rbrace,P$ | 3 |
+| $Q\setminus\lbrace y\rbrace$ | $\varnothing,\lbrace b\rbrace,P$ | 3 |
+| $Q\setminus\lbrace z\rbrace$ | $\varnothing,\lbrace c\rbrace,P$ | 3 |
 | $Q$ | $P$ 的全部子集 | 8 |
 
 同一行内对并运算封闭。中间三行中不同行相并，外部部分变成 $Q$，此时所有内部部分都允许。首行参与取并时，内部部分保持原样或变成 $P$。末行参与时，外部部分总是 $Q$。这就证明了封闭性。三元成员 $P$ 的三个元素各出现 $1+4+4=9$ 次，外部元素 $w$ 出现 17 次。因此“指定三元成员中必有高频元素”的加强命题不成立。这个族本身满足 Frankl 猜想要求的频率条件。

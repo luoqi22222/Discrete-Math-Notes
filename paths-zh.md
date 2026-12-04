@@ -117,7 +117,7 @@ $$
 
 $$
 \frac{S_{n,n-1}}{S_{n,n}}\sim
-\sqrt2\,\lambda^n n^n\frac{(n^2-n)!}{(n^2)!}
+\sqrt{2}\cdot\lambda^n n^n\frac{(n^2-n)!}{(n^2)!}
 \sim\sqrt{2e}\left(\frac{\lambda}{n}\right)^n.
 $$
 
