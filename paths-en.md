@@ -111,7 +111,7 @@ $$
 \frac{H_m(t)}{\binom{t}{m}}=1+\frac{m}{t-m+1}+O(n^{-2}).
 $$
 
-Since $nm/(t-m+1)\to\lambda$ uniformly, the $n$th power of this ratio tends to $e^\lambda=2$. For the tails, insert the factors $\binom{m}{m-j}\ge1$ and apply Vandermonde's identity to get $H_m(t)\le\binom{t+m}{m}$. The previous bound now uses $e^{\lambda m}f(u+m)$ in place of $f(u)$. For large $n$, the shift $m=O(n)$ is less than $u_0\eta/2$. Outside the original interval the shifted points therefore lie outside the narrower interval. The exponential tail bound absorbs $e^{\lambda m}$, giving $I_n\sim 2S_{n,n-1}$.
+Since $nm/(t-m+1)\to\lambda$ uniformly, this ratio raised to the power $n$ tends to $e^\lambda=2$. For the tails, insert the factors $\binom{m}{m-j}\ge1$ and apply Vandermonde's identity to get $H_m(t)\le\binom{t+m}{m}$. The previous bound now uses $e^{\lambda m}f(u+m)$ in place of $f(u)$. For large $n$, the shift $m=O(n)$ is less than $u_0\eta/2$. Outside the original interval the shifted points therefore lie outside the narrower interval. The exponential tail bound absorbs $e^{\lambda m}$, giving $I_n\sim 2S_{n,n-1}$.
 
 Dividing the two estimates gives
 
